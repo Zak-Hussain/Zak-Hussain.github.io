@@ -1,0 +1,6 @@
+spec.md
+cv.pdf
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/

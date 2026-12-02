@@ -1,0 +1,38 @@
+# Publications, newest first. To add one, copy an entry and edit it.
+# `url` is optional (DOI, arXiv, or publisher page). "Hussain, Z." is bolded automatically.
+
+- authors: Binz, M., …, Hussain, Z., …, & Schulz, E.
+  year: 2026
+  title: Post-training makes large language models less human-like
+  venue: arXiv preprint arXiv:2605.07632
+  url: https://arxiv.org/abs/2605.07632
+
+- authors: Hussain, Z., Mata, R., & Wulff, D. U.
+  year: 2027
+  title: How human-like is LLM cognition?
+  venue: Current Opinion in Behavioral Sciences, 73, 101700
+  url:  # TODO: add DOI
+
+- authors: Hussain, Z., Mata, R., & Wulff, D. U.
+  year: 2025
+  title: A rebuttal of two common deflationary stances against LLM cognition
+  venue: "Findings of the Association for Computational Linguistics: ACL 2025 (pp. 24208–24213)"
+  url: https://doi.org/10.18653/v1/2025.findings-acl.1242
+
+- authors: Hussain, Z., Binz, M., Mata, R., & Wulff, D. U.
+  year: 2024
+  title: A tutorial on open-source large language models for behavioral science
+  venue: Behavior Research Methods, 56(8), 8214–8237
+  url: https://doi.org/10.3758/s13428-024-02455-8
+
+- authors: Hussain, Z., Mata, R., Newell, B. R., & Wulff, D. U.
+  year: 2024
+  title: Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase
+  venue: arXiv preprint arXiv:2412.04936
+  url: https://arxiv.org/abs/2412.04936
+
+- authors: Hussain, Z., Mata, R., & Wulff, D. U.
+  year: 2024
+  title: Novel embeddings improve the prediction of risk perception
+  venue: EPJ Data Science, 13(1), 38
+  url: https://doi.org/10.1140/epjds/s13688-024-00478-x
