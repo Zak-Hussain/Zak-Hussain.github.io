@@ -9,7 +9,7 @@ title: Home
 
 Technical AI safety researcher, educator, and consultant.
 
-I'm a computational cognitive scientist. My PhD [compared how humans and large language models (LLMs) process information](https://edoc.unibas.ch/entities/publication/c2ad611e-6dfe-48ee-aeba-aaca039e5a28). That research, and my work since, left me seriously concerned about global catastrophic risks posed by frontier AI. 
+I'm a computational cognitive scientist. [My PhD thesis](https://edoc.unibas.ch/entities/publication/c2ad611e-6dfe-48ee-aeba-aaca039e5a28) compared how humans and large language models (LLMs) process information. That research, and my work since, left me seriously concerned about global catastrophic risks posed by frontier AI. 
 
 My work now focuses on AI evaluations: measuring what AI systems can do and how they tend to behave. I'm a Technical AI Safety Research Fellow at [Illuminate Tech](https://illuminatetech.co.uk/), and an [independent scientific researcher](/publications/). 
 
