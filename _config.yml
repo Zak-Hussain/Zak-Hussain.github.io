@@ -5,13 +5,15 @@ linkedin: https://www.linkedin.com/in/zakir-a-s-hussain
 scholar: https://scholar.google.com/citations?user=jTtsAv8AAAAJ&hl=en
 github: https://github.com/Zak-Hussain
 
+permalink: pretty
+
 nav:
   - title: Home
     url: /
   - title: Services
     url: /services/
-  - title: Publications
-    url: /publications/
+  - title: Research
+    url: /research/
 
 exclude:
   - spec.md
