@@ -19,8 +19,8 @@ I also give talks, lead workshops, and teach winter/summer schools on frontier A
 
 ## Organisations I've worked with
 
-<ul>
+<ul class="org-logos">
 {% for org in site.data.organisations %}
-  <li><a href="{{ org.url }}">{{ org.name }}</a>: {{ org.role }}</li>
+  <li><a href="{{ org.url }}"{% if org.logo_class %} class="{{ org.logo_class }}"{% endif %}>{% if org.logo %}<img src="{{ org.logo | relative_url }}" alt="{{ org.name }}" title="{{ org.name }}">{% else %}{{ org.name }}{% endif %}</a></li>
 {% endfor %}
 </ul>

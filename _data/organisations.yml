@@ -1,12 +1,22 @@
 # Organisations I have worked with or for. Shown on the home page.
+# `logo` is optional: entries without one are shown as a text link.
 - name: Illuminate Tech
   url: https://illuminatetech.co.uk/
+  logo: /images/logos/illuminate-tech.png
+  logo_class: crop-illuminate  # the image is a large ring; CSS crops it to the wordmark
 
 - name: GSERM (Global School in Empirical Research Methods)
   url: https://gserm.org/
+  logo: /images/logos/gserm.png
 
 - name: University of Basel
   url: https://www.unibas.ch/en.html
+  logo: /images/logos/unibas.svg
 
 - name: University of Zurich
   url: https://www.uzh.ch/en.html
+  logo: /images/logos/uzh.svg
+
+- name: LMU Munich
+  url: https://www.lmu.de/en/
+  logo: /images/logos/lmu.svg
