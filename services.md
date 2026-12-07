@@ -24,4 +24,4 @@ My research is on AI evaluations. If you're working on evaluating AI systems and
 
 ---
 
-Interested in any of these? [Get in touch](/contact/).
+Interested in any of these? [Get in touch](mailto:{{ site.email }}).

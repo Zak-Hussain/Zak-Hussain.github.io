@@ -15,7 +15,7 @@ My work now focuses on AI evaluations: measuring what AI systems can do and how 
 
 I also give talks, lead workshops, and teach winter/summer schools on frontier AI risks and opportunities. 
 
-[See what I offer](/services/) or [get in touch](/contact/).
+[See what I offer](/services/) or [get in touch](mailto:{{ site.email }}).
 
 ## Organisations I've worked with
 
