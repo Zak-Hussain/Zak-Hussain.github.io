@@ -5,8 +5,6 @@ title: Home
 
 <img src="{{ '/images/WU_talk.jpeg' | relative_url }}" alt="Zak Hussain giving a talk to a seated audience">
 
-# Zak Hussain
-
 Technical AI safety researcher, educator, and consultant.
 
 I'm a computational cognitive scientist. [My PhD thesis](https://edoc.unibas.ch/entities/publication/c2ad611e-6dfe-48ee-aeba-aaca039e5a28) compared how humans and large language models (LLMs) process information. That research, and my work since, left me seriously concerned about global catastrophic risks posed by frontier AI. 
