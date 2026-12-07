@@ -36,3 +36,9 @@
   title: Novel embeddings improve the prediction of risk perception
   venue: EPJ Data Science, 13(1), 38
   url: https://doi.org/10.1140/epjds/s13688-024-00478-x
+
+- authors: Wulff, D. U., Hussain, Z., Aeschbach, S., & Mata, R.
+  year: 2024
+  title: Evaluating language model alignment with free associations
+  venue: Proceedings of the Annual Meeting of the Cognitive Science Society, 46
+  url: https://escholarship.org/uc/item/98p056xc
