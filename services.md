@@ -7,7 +7,7 @@ title: Services
 
 <img src="{{ '/images/WU_talk.jpeg' | relative_url }}" alt="Zak Hussain giving a talk to a seated audience">
 
-I'm based in Melbourne and can work with you in person or online. I'm also happy to travel, including to the UK and Switzerland.
+I'm based in Melbourne and can work with you in person or online. I'm also happy to travel!
 
 ## AI safety talks and workshops
 

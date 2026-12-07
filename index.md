@@ -7,13 +7,13 @@ title: Home
 
 # Zak Hussain
 
-Technical AI safety researcher, educator, and consultant, based in Melbourne.
+Technical AI safety researcher, educator, and consultant.
 
-I'm a computational cognitive scientist. I did my PhD at the University of Basel, Switzerland, where I compared how humans and large language models (LLMs) process information. That research, and my work in the year since finishing it, left me seriously concerned about the risks posed by advanced AI, including risks at a global scale.
+I'm a computational cognitive scientist. My PhD [compared how humans and large language models (LLMs) process information](https://edoc.unibas.ch/entities/publication/c2ad611e-6dfe-48ee-aeba-aaca039e5a28). That research, and my work since, left me seriously concerned about global catastrophic risks posed by frontier AI. 
 
-My research now focuses on AI evaluations: how we measure what AI systems can do and how they behave. I'm currently a Technical AI Safety Research Fellow at [Illuminate Tech](https://illuminatetech.co.uk/).
+My work now focuses on AI evaluations: measuring what AI systems can do and how they tend to behave. I'm a Technical AI Safety Research Fellow at [Illuminate Tech](https://illuminatetech.co.uk/), and an [independent scientific researcher](/publications/). 
 
-I also teach. So far that has mostly meant teaching academic researchers how to use LLMs in their work. I'd like to extend this to industry and government, with a focus on AI safety and risk.
+I also give talks, lead workshops, and teach winter/summer schools on frontier AI risks and opportunities. 
 
 [See what I offer](/services/) or [get in touch](/contact/).
 
