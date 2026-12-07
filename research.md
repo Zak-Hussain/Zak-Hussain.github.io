@@ -18,4 +18,4 @@ title: Research
 {% endfor %}
 </ul>
 
-For a complete list, see my [Google Scholar profile]({{ site.scholar }}).
+For a complete list, see my [Google Scholar]({{ site.scholar }}).
