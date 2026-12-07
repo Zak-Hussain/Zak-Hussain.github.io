@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-<img class="headshot" src="{{ '/images/cds_photo.jpeg' | relative_url }}" alt="Photo of Zak Hussain">
+<img src="{{ '/images/WU_talk.jpeg' | relative_url }}" alt="Zak Hussain giving a talk to a seated audience">
 
 # Zak Hussain
 

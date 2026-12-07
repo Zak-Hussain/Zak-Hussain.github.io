@@ -12,7 +12,6 @@ header nav a { margin-left: 1rem; }
 header nav a[aria-current="page"] { font-weight: bold; }
 .site-title { font-weight: bold; text-decoration: none; color: inherit; }
 img { max-width: 100%; height: auto; }
-.headshot { max-width: 220px; }
 .publications li { margin-bottom: 1rem; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.9rem; }
 .org-logos { list-style: none; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
