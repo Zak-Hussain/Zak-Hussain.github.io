@@ -13,7 +13,7 @@ I also regularly give talks, run workshops, and teach at summer and winter schoo
 
 [See what I offer](/services/) or [get in touch](mailto:{{ site.email }}).
 
-### Organisations I've worked with
+<p class="org-label">Working with</p>
 
 <ul class="org-logos">
 {% for org in site.data.organisations %}

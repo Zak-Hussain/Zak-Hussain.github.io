@@ -12,8 +12,8 @@ I'm based in Melbourne and can work with you in person or online. I'm also happy
 
 ## AI safety talks and workshops
 
-- **Talks (~1 hour):** an introduction to AI safety and AI risk for non-specialist audiences in industry, government, or academia.
-- **Workshops (1 day):** a more hands-on session, tailored to your organisation, on how current AI systems work, where they fail, and how to think about the risks.
+- **Talks (~1 hour, free of charge):** an introduction to AI safety and AI risk for non-specialist audiences in industry, government, or academia.
+- **Workshops (1–2 days, paid):** a more hands-on session, tailored to your organisation, on how current AI systems work, where they fail, and how to think about the risks.
 
 ## University courses
 
