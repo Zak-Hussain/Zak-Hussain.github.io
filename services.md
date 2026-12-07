@@ -17,7 +17,7 @@ I'm based in Melbourne and can work with you in person or online. I'm also happy
 
 ## University courses
 
-Courses longer than a day for graduate students and researchers, on using LLMs in research. I've taught these as a semester-long seminar, at summer schools, and as intensive workshops. Course content can be adapted to your audience.
+I teach courses longer than a day for graduate students and researchers, on using LLMs in research. I've taught these as a semester-long seminar, at summer schools, and as intensive workshops. Course content can be adapted to your audience.
 
 ## AI evaluation
 
