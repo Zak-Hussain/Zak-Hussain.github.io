@@ -9,7 +9,7 @@ I'm a computational cognitive scientist. [My PhD thesis](https://edoc.unibas.ch/
 
 My work now focuses on AI evaluations: measuring what AI systems can do and how they tend to behave. I'm a Technical AI Safety Research Fellow at [Illuminate Tech](https://illuminatetech.co.uk/), and an [independent scientific researcher](/research/).
 
-I also regularly give talks, run workshops, and teach at summer and winter schools on the risks and opportunities of frontier AI, at venues ranging from international schools such as [GSERM](https://gserm.org/) to conferences such as [ACL 2025](https://2025.aclweb.org/).
+I also regularly give talks, run workshops, and teach at summer and winter schools internationally on the opportunities, and increasingly the risks, of frontier AI. 
 
 [See what I offer](/services/) or [get in touch](mailto:{{ site.email }}).
 
