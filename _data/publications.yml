@@ -1,12 +1,6 @@
 # Publications, newest first. To add one, copy an entry and edit it.
 # `url` is optional (DOI, arXiv, or publisher page). "Hussain, Z." is bolded automatically.
 
-- authors: Hussain, Z., Mata, R., & Wulff, D. U.
-  year: 2027
-  title: How human-like is LLM cognition?
-  venue: Current Opinion in Behavioral Sciences, 73, 101700
-  url: https://doi.org/10.1016/j.cobeha.2026.101700
-
 - authors: Binz, M., …, Hussain, Z., …, & Schulz, E.
   year: 2026
   title: Post-training makes large language models less human-like

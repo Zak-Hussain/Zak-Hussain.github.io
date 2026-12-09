@@ -3,10 +3,10 @@ layout: default
 title: Research
 ---
 
-# Research
+# Selected Research 
 
-{% include figure.html src="/images/human_like_web.png" paper="How human-like is LLM cognition?"
-   alt="Diagram of an AI system: an input prompt passes through a neural network's internal state (weights, activations, circuits), shaped by its training data, architecture, objective function and learning rule, to produce behaviour such as a choice, a probability, or a verbal explanation." %}
+{% include figure.html src="/images/illustration_attention.png" paper="A tutorial on open-source large language models for behavioral science"
+   alt="Diagram of a transformer layer: token embeddings pass through multiple attention heads (queries, keys, values and an attention matrix) to give contextualised embeddings, followed by feed-forward layers with residual connections." %}
 
 <ul class="publications">
 {% for pub in site.data.publications %}

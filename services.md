@@ -5,10 +5,7 @@ title: Services
 
 # Services
 
-{% include figure.html src="/images/illustration_attention.png" paper="A tutorial on open-source large language models for behavioral science"
-   alt="Diagram of a transformer layer: token embeddings pass through multiple attention heads (queries, keys, values and an attention matrix) to give contextualised embeddings, followed by feed-forward layers with residual connections." %}
-
-I'm based in Melbourne and can work with you in person or online. I'm also open to travelling for larger commitments! 
+I'm based in Melbourne and can work with you in person or online. I'm also happy to travel for larger commitments! 
 
 ## AI safety talks and workshops
 
