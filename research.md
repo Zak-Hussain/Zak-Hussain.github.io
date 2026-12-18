@@ -3,7 +3,7 @@ layout: default
 title: Research
 ---
 
-# Selected Research 
+# Selected Writing 
 
 {% include figure.html src="/images/illustration_attention.png" paper="A tutorial on open-source large language models for behavioral science"
    alt="Diagram of a transformer layer: token embeddings pass through multiple attention heads (queries, keys, values and an attention matrix) to give contextualised embeddings, followed by feed-forward layers with residual connections." %}

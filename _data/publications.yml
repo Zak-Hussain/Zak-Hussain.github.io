@@ -1,6 +1,12 @@
 # Publications, newest first. To add one, copy an entry and edit it.
 # `url` is optional (DOI, arXiv, or publisher page). "Hussain, Z." is bolded automatically.
 
+- authors: Hussain, Z.
+  year: 2026
+  title: Why evaluating frontier AI is hard
+  venue: Illuminate Tech Insights (blog post)
+  url: https://illuminatetech.co.uk/insights/why-evaluating-frontier-ai-is-hard
+
 - authors: Binz, M., …, Hussain, Z., …, & Schulz, E.
   year: 2026
   title: Post-training makes large language models less human-like
